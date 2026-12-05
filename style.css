@@ -1,0 +1,362 @@
+:root {
+  --verde-principal: #1b7a43;
+  --verde-escuro: #135930;
+  --verde-suave: #eef7f1;
+  --amarelo-destaque: #f4b400;
+  --amarelo-suave: #fff9e6;
+  --azul-texto: #16324f;
+  --cinza-texto: #4a5568;
+  --fundo-pagina: #fafcf9;
+  --branco: #ffffff;
+  --borda: #dce8e0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--fundo-pagina);
+  color: var(--azul-texto);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Cabeçalho */
+.topo {
+  background-color: var(--branco);
+  border-bottom: 3px solid var(--amarelo-destaque);
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.topo-conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.nome-projeto {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--verde-principal);
+  line-height: 1.1;
+}
+
+.subtitulo-projeto {
+  font-size: 0.85rem;
+  color: var(--cinza-texto);
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--azul-texto);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.btn-menu {
+  background-color: var(--verde-suave);
+  color: var(--verde-principal) !important;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--borda);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--verde-suave) 0%, var(--amarelo-suave) 100%);
+  padding: 56px 0;
+  border-bottom: 1px solid var(--borda);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.tag-local {
+  display: inline-block;
+  background-color: var(--branco);
+  color: var(--verde-principal);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--borda);
+  margin-bottom: 14px;
+}
+
+.hero-texto h1 {
+  font-size: 2.3rem;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  color: var(--azul-texto);
+}
+
+.hero-texto p {
+  font-size: 1.08rem;
+  color: var(--cinza-texto);
+  margin-bottom: 24px;
+}
+
+.hero-acoes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-principal {
+  background-color: var(--verde-principal);
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 13px 22px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.btn-principal:hover {
+  background-color: var(--verde-escuro);
+}
+
+.btn-secundario {
+  background-color: var(--branco);
+  color: var(--azul-texto);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 13px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--borda);
+}
+
+.hero-card {
+  background-color: var(--branco);
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid var(--borda);
+  box-shadow: 0 8px 24px rgba(22, 50, 79, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.destaque-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.destaque-item .icone {
+  font-size: 1.5rem;
+  background-color: var(--amarelo-suave);
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.destaque-item p {
+  font-size: 0.9rem;
+  color: var(--cinza-texto);
+}
+
+/* Como funciona */
+.secao-clara {
+  padding: 56px 0;
+  text-align: center;
+}
+
+.secao-clara h2 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.descricao-secao {
+  color: var(--cinza-texto);
+  margin-bottom: 32px;
+}
+
+.passos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: left;
+}
+
+.passo-card {
+  background-color: var(--branco);
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid var(--borda);
+}
+
+.passo-card .numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background-color: var(--amarelo-destaque);
+  color: var(--azul-texto);
+  font-weight: 800;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+.passo-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.passo-card p {
+  font-size: 0.95rem;
+  color: var(--cinza-texto);
+}
+
+/* Triagem */
+.secao-triagem {
+  padding: 40px 0 64px;
+}
+
+.caixa-triagem {
+  background-color: var(--branco);
+  border: 2px solid var(--verde-principal);
+  border-radius: 18px;
+  padding: 32px;
+  max-width: 720px;
+  margin: 0 auto;
+  box-shadow: 0 10px 28px rgba(27, 122, 67, 0.08);
+}
+
+.caixa-triagem h2 {
+  margin-bottom: 6px;
+}
+
+.caixa-triagem > p {
+  color: var(--cinza-texto);
+  margin-bottom: 24px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.campo select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #b8c9be;
+  font-size: 1rem;
+  background-color: var(--fundo-pagina);
+  color: var(--azul-texto);
+}
+
+.btn-largura {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.resultado {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: var(--verde-suave);
+  border-left: 5px solid var(--verde-principal);
+}
+
+.resultado h3 {
+  color: var(--verde-escuro);
+  margin-bottom: 8px;
+}
+
+.resultado ul {
+  margin: 12px 0 0 20px;
+  color: var(--azul-texto);
+}
+
+.resultado li {
+  margin-bottom: 6px;
+}
+
+.oculto {
+  display: none;
+}
+
+/* Rodapé */
+.rodape {
+  background-color: var(--azul-texto);
+  color: var(--branco);
+  padding: 28px 0;
+  font-size: 0.9rem;
+}
+
+.rodape-conteudo {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.rodape-nota {
+  color: #cbd5e1;
+}
+
+/* Responsivo para celular */
+@media (max-width: 768px) {
+  .hero-grid,
+  .passos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-texto h1 {
+    font-size: 1.85rem;
+  }
+}

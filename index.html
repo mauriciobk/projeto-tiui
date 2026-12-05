@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto Tiuí — Retome seus estudos em Santa Maria</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <div class="marca">
+        <img src="logo-tiui.png" alt="Logo Projeto Tiuí" class="logo-img" />
+        <div>
+          <span class="nome-projeto">Projeto Tiuí</span>
+          <span class="subtitulo-projeto">Educação para seguir em frente</span>
+        </div>
+      </div>
+      <nav class="menu">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#triagem" class="btn-menu">Descobrir meu caminho</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção Principal (Hero) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-texto">
+        <span class="tag-local">Santa Maria • RS</span>
+        <h1>Nunca é tarde para concluir seus estudos.</h1>
+        <p>
+          O <strong>Projeto Tiuí</strong> é uma iniciativa gratuita e comunitária que ajuda jovens e adultos a encontrarem o caminho mais simples e sem burocracia para terminar o Ensino Fundamental ou Médio.
+        </p>
+        <div class="hero-acoes">
+          <a href="#triagem" class="btn-principal">Ver opções para mim</a>
+          <a href="#como-funciona" class="btn-secundario">Entender como funciona</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="destaque-item">
+          <span class="icone">📚</span>
+          <div>
+            <strong>100% Gratuito</strong>
+            <p>Orientação sobre escolas públicas, EJA, NEEJA e ENCCEJA.</p>
+          </div>
+        </div>
+        <div class="destaque-item">
+          <span class="icone">🧭</span>
+          <div>
+            <strong>Sem complicação</strong>
+            <p>Você descobre em 1 minuto qual modalidade combina com sua rotina.</p>
+          </div>
+        </div>
+        <div class="destaque-item">
+          <span class="icone">🤝</span>
+          <div>
+            <strong>Apoio local</strong>
+            <p>Informações diretas sobre vagas e horários em Santa Maria.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section id="como-funciona" class="secao-clara">
+    <div class="container">
+      <h2>Como o Projeto Tiuí ajuda você</h2>
+      <p class="descricao-secao">Três passos simples para sair da dúvida e voltar a estudar.</p>
+      
+      <div class="passos-grid">
+        <div class="passo-card">
+          <span class="numero">1</span>
+          <h3>Você responde 2 perguntas</h3>
+          <p>Sem precisar criar conta, informar CPF ou preencher formulários longos.</p>
+        </div>
+        <div class="passo-card">
+          <span class="numero">2</span>
+          <h3>Mostramos seus caminhos</h3>
+          <p>Explicamos as diferenças entre aulas presenciais, semipresenciais ou prova única.</p>
+        </div>
+        <div class="passo-card">
+          <span class="numero">3</span>
+          <h3>Você sabe onde ir</h3>
+          <p>Indicamos as escolas e órgãos de Santa Maria (como NEEJA, SMED e 8ª CRE) e o que levar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Triagem Rápida -->
+  <section id="triagem" class="secao-triagem">
+    <div class="container">
+      <div class="caixa-triagem">
+        <h2>Descubra o melhor caminho para você</h2>
+        <p>Selecione sua situação atual para ver as opções gratuitas disponíveis:</p>
+
+        <form id="form-triagem" class="formulario">
+          <div class="campo">
+            <label for="etapa">Qual etapa você deseja concluir?</label>
+            <select id="etapa" required>
+              <option value="">Escolha uma opção...</option>
+              <option value="fundamental">Ensino Fundamental (1º ao 9º ano)</option>
+              <option value="medio">Ensino Médio (1º ao 3º ano)</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="disponibilidade">Como prefere estudar?</label>
+            <select id="disponibilidade" required>
+              <option value="">Escolha uma opção...</option>
+              <option value="presencial">Aulas presenciais à noite (com professor na sala)</option>
+              <option value="flexivel">Estudar em casa / horários flexíveis (semipresencial)</option>
+              <option value="prova">Fazer uma prova única para pegar o certificado (ENCCEJA)</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-principal btn-largura">Mostrar meu resultado</button>
+        </form>
+
+        <!-- Área onde o resultado aparece -->
+        <div id="resultado-triagem" class="resultado oculto"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div>
+        <strong>Projeto Tiuí</strong> — Iniciativa comunitária de apoio à educação de jovens e adultos.
+      </div>
+      <div class="rodape-nota">
+        © 2026 Projeto Tiuí • Santa Maria, RS • Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
